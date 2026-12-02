@@ -2,14 +2,23 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
 
 body {
-    background-color: black;
+    /* background-color: black;
     background-image: url("../img/background.png");
     background-size: cover;
     background-position: center top;
-    background-repeat: no-repeat;
+    background-repeat: no-repeat; */
+    background-color: #080808;
+
+    background-image:
+        linear-gradient(to right, #ffffff10 1.5px, transparent 1px),
+        linear-gradient(to bottom, #ffffff10 1.5px, transparent 1px);
+
+    background-size: 30px 30px;
     padding: 0;
     margin: 0;
 }
+
+
 
 #logo-img {
     width: 50vw;
@@ -17,7 +26,7 @@ body {
 
 .hero-section {
     padding-left: 2.2vw;
-    padding-top: 8vw;
+    padding-top: 14vh;
     align-items: center;
 }
 .hero-text h1 {
@@ -25,6 +34,7 @@ body {
     font-family: "Space Grotesk", sans-serif;
     font-weight: 700;
     font-size: 3vw;
+    margin: clamp(15px, 2vh, 25px) 0;
 }
 
 .description {
@@ -32,10 +42,12 @@ body {
     font-family: "IBM Plex Mono", monospace;
     font-weight: 400;
     font-size: 1.5vw;
+    margin: 0;
 }
 
 .hero-text {
     padding-left: 2.2vw;
+    margin: 0;
 }
 
 .hero-text strong {
@@ -48,6 +60,7 @@ body {
     justify-content: flex-start;
     align-items: center;
     height: 96px;
+    margin: clamp(10px, 1.5vh, 25px) 0;
 }
 
 hr {
@@ -74,7 +87,7 @@ hr {
     align-items: center;
 }
 .buttons {
-    margin-top: 30px;
+    margin-top: 10px;
 }
 
 .white-button {
@@ -152,22 +165,26 @@ hr {
     top: 140px;
 }
 
+/* .robot-img:has(.trigger:hover) .hero-section { 
+    opacity: 0;
+} */
+
 .navigation {
-    background-color: #000000b6;
+    background-color: #00000035;
     position: fixed;
     overflow: hidden;
-    backdrop-filter: blur(3px);
+    backdrop-filter: blur(2px);
     width: 100vw;
     z-index: 999;
     border-bottom: 1px solid rgb(80, 80, 80);
-    height: 80px;
+    height: clamp(60px, 9vh, 100px);
     align-items: center;
     display: flex;
     top: 0;
     justify-content: space-between;
 }
 .navigation p {
-    font-size: 1.5vw;
+    font-size: 2vw;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 700;
     color:white;
@@ -175,24 +192,25 @@ hr {
 }
 ul {
     list-style-type: none;
-    margin-left: 40px;
+    margin-right: 2vw;
     padding: 0;
 
 }
 
 ul li {
     float: right;
+    padding-right: 20px;
 }
 
 ul li a {
     display: block;
     color: white;
     text-align: center;
-    padding: 14px 16px;
+    padding: 10px 20px;
     text-decoration: none;
-        font-size: 1.5vw;
+    font-size: 1.2vw;
     font-family: "Space Grotesk", sans-serif;
-    font-weight: 700;
+    font-weight: 400;
 }
 
 ul li a:hover {
@@ -201,4 +219,18 @@ ul li a:hover {
 
 .selected {
     color: #FF5D03;
+}
+
+.contact {
+    color: #FF5D03;
+    border: 2px solid #FF5D03;
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+    font-size: 1vw;
+}
+
+.contact img {
+    width: 32px;
+    margin-left: 10px;
 }
