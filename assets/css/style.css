@@ -74,21 +74,30 @@ hr {
 .social-buttons img {
     width: 48px;
     margin: 0;
+        transition: all .5s;
+
 }
 .social-buttons a {
     margin: 0;
     display: inline-flex;
     align-items: center;
     margin-right: 20px;
+    transition: all 1s;
+}
+
+.social-buttons a:hover img {
+    width: 55px;
 }
 
 .social-buttons {
     display: flex;
     align-items: center;
 }
+
 .buttons {
     margin-top: 10px;
 }
+
 
 .white-button {
     background-color: white;
@@ -199,22 +208,25 @@ ul {
 
 ul li {
     float: right;
-    padding-right: 20px;
+    padding-right: 30px;
 }
 
 ul li a {
     display: block;
     color: white;
     text-align: center;
-    padding: 10px 20px;
+    padding: 10px 10px;
     text-decoration: none;
     font-size: 1.2vw;
     font-family: "Space Grotesk", sans-serif;
-    font-weight: 400;
+    font-weight: 700;
+    transition: all 1s;
+    border-bottom: 3px solid #ff5b0300;
+
 }
 
 ul li a:hover {
-    background-color: #111111;
+    border-bottom: 3px solid #FF5D03;
 }
 
 .selected {
@@ -228,9 +240,13 @@ ul li a:hover {
     align-items: center;
     display: flex;
     font-size: 1vw;
+    font-weight: 400;
+    padding: 20 30px;
+
 }
 
 .contact img {
-    width: 32px;
+    width: 25px;
     margin-left: 10px;
+    margin-right: 10px;
 }
